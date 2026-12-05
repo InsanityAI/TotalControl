@@ -1,1 +1,1 @@
----@class TCUnit: WorldObject
+---@class TCUnit: TCWorldObject

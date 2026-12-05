@@ -46,8 +46,8 @@ OnInit.module("TotalControl/Adapter/Warcraft3/Natives/UnitNatives", function(req
     UnitNatives.IsInRange = IsUnitInRangeXY
     UnitNatives.IsInRangeOfUnit = IsUnitInRange
     UnitNatives.IsInRangeOfLocation = IsUnitInRangeLoc
-    UnitNatives.IsVisible =
-    IsUnitVisible                         -- as insane as this sounds, I think Visible is not necessarily a reverse of IsInvisible....
+    -- as insane as this sounds, I think Visible is not necessarily a reverse of IsInvisible....
+    UnitNatives.IsVisible = IsUnitVisible
     UnitNatives.IsInFog = IsUnitFogged
     UnitNatives.IsInBlackMask = IsUnitMasked
     UnitNatives.IsInTransport = IsUnitInTransport

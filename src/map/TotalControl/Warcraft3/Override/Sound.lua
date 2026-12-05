@@ -7,6 +7,7 @@ OnInit.module("TotalControl/Warcraft3/Override/Sound", function(require)
     -- ---@param environmentName string
     -- function NewSoundEnvironment(environmentName) end
 
+    ---@diagnostic disable-next-line: duplicate-doc-alias
     ---@alias sound TCGenericSoundInstance
 
     local sound ---@type TCGenericSoundInstance

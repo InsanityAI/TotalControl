@@ -10,7 +10,6 @@ OnInit.module("TotalControl/Adapter/Warcraft3/Natives/TimerNatives", function(re
     TimerNatives.GetTimeout = TimerGetTimeout
     TimerNatives.Pause = PauseTimer
     TimerNatives.Resume = ResumeTimer
-    TimerNatives.GetExpired = GetExpiredTimer
     return TimerNatives
 end)
 if Debug then Debug.endFile() end

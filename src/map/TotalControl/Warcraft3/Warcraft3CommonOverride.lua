@@ -2,8 +2,7 @@ if Debug then Debug.beginFile "TotalControl/Warcraft3/Warcraft3CommonOverride" e
 OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require)
     ---@param i integer
     ---@return race
-    ConvertRace = function(i)
-    end
+    ConvertRace = function(i) end
 
     ---@param i integer
     ---@return alliancetype
@@ -2175,7 +2174,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     PATHING_FLAG_UNAMPHIBIOUS = ConvertPathingFlag(128) ---@type pathingflag
     PATHING_FLAG_UNITEMPLACABLE = ConvertPathingFlag(256) ---@type pathingflag
 
-   
+
 
     -- ============================================================================
     --   ( i.e. call SetPlayers before SetPlayerColor...
@@ -2694,33 +2693,6 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param whichRegion region
     ---@param whichLocation location
     function RegionClearCellAtLoc(whichRegion, whichLocation) end -- (native)
-
-    ---@param x number
-    ---@param y number
-    ---@return location
-    function Location(x, y) end -- (native)
-
-    ---@param whichLocation location
-    function RemoveLocation(whichLocation) end -- (native)
-
-    ---@param whichLocation location
-    ---@param newX number
-    ---@param newY number
-    function MoveLocation(whichLocation, newX, newY) end -- (native)
-
-    ---@param whichLocation location
-    ---@return number
-    function GetLocationX(whichLocation) end -- (native)
-
-    ---@param whichLocation location
-    ---@return number
-    function GetLocationY(whichLocation) end -- (native)
-
-    --  This function is asynchronous. The values it returns are not guaranteed synchronous between each player.
-    --   If you attempt to use it in a synchronous manner, it may cause a desync.
-    ---@param whichLocation location
-    ---@return number
-    function GetLocationZ(whichLocation) end -- (native)
 
     ---@param whichRegion region
     ---@param whichUnit unit
@@ -3374,9 +3346,9 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param whichTrigger trigger
     function TriggerExecuteWait(whichTrigger) end -- (native)
 
-    function TriggerSyncStart() end           -- (native)
+    function TriggerSyncStart() end               -- (native)
 
-    function TriggerSyncReady() end           -- (native)
+    function TriggerSyncReady() end               -- (native)
 
     -- ============================================================================
     --  Widget API
@@ -4007,7 +3979,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param flag boolean
     function SetUnitPathing(whichUnit, flag) end -- (native)
 
-    function ClearSelection() end            -- (native)
+    function ClearSelection() end                -- (native)
 
     ---@param whichUnit unit
     ---@param flag boolean
@@ -4965,7 +4937,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param doScoreScreen boolean
     function RestartGame(doScoreScreen) end -- (native)
 
-    function ReloadGame() end           -- (native)
+    function ReloadGame() end               -- (native)
 
     --  %%% SetCampaignMenuRace is deprecated.  It must remain to support
     --  old maps which use it, but all new maps should use SetCampaignMenuRaceEx
@@ -4975,7 +4947,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param campaignIndex integer
     function SetCampaignMenuRaceEx(campaignIndex) end -- (native)
 
-    function ForceCampaignSelectScreen() end      -- (native)
+    function ForceCampaignSelectScreen() end          -- (native)
 
     ---@param saveFileName string
     ---@param doScoreScreen boolean
@@ -5009,7 +4981,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param showWindow boolean
     function SaveGameCheckpoint(saveFileName, showWindow) end -- (native)
 
-    function SyncSelections() end                         -- (native)
+    function SyncSelections() end                             -- (native)
 
     ---@param whichFloatGameState fgamestate
     ---@param value number
@@ -5064,7 +5036,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@return boolean
     function GetCustomCampaignButtonVisible(whichButton) end -- (native)
 
-    function DoNotSaveReplay() end                       -- (native)
+    function DoNotSaveReplay() end                           -- (native)
 
     -- ============================================================================
     --  Dialog API
@@ -5277,7 +5249,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param e number
     function SetTerrainFog(a, b, c, d, e) end -- (native)
 
-    function ResetTerrainFog() end        -- (native)
+    function ResetTerrainFog() end            -- (native)
 
     ---@param a number
     ---@param b number
@@ -5315,7 +5287,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param message string
     function DisplayTimedTextFromPlayer(toPlayer, x, y, duration, message) end -- (native)
 
-    function ClearTextMessages() end                                       -- (native)
+    function ClearTextMessages() end                                           -- (native)
 
     ---@param terrainDNCFile string
     ---@param unitDNCFile string
@@ -5439,9 +5411,9 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     function PlayCinematic(movieName) end -- (native)
 
     ---@param key string
-    function ForceUIKey(key) end -- (native)
+    function ForceUIKey(key) end     -- (native)
 
-    function ForceUICancel() end -- (native)
+    function ForceUICancel() end     -- (native)
 
     function DisplayLoadDialog() end -- (native)
 
@@ -5637,9 +5609,9 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param description string
     function DefeatConditionSetDescription(whichCondition, description) end -- (native)
 
-    function FlashQuestDialogButton() end                               -- (native)
+    function FlashQuestDialogButton() end                                   -- (native)
 
-    function ForceQuestDialogUpdate() end                               -- (native)
+    function ForceQuestDialogUpdate() end                                   -- (native)
 
     -- ============================================================================
     --  Timer Dialog API
@@ -5964,7 +5936,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param y4 number
     function SetCameraBounds(x1, y1, x2, y2, x3, y3, x4, y4) end -- (native)
 
-    function StopCamera() end                                -- (native)
+    function StopCamera() end                                    -- (native)
 
     ---@param duration number
     function ResetToGameCamera(duration) end -- (native)
@@ -6155,7 +6127,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param voiceoverDuration number
     function SetCinematicScene(portraitUnitId, color, speakerTitle, text, sceneDuration, voiceoverDuration) end -- (native)
 
-    function EndCinematicScene() end                                                                        -- (native)
+    function EndCinematicScene() end                                                                            -- (native)
 
     ---@param flag boolean
     function ForceCinematicSubtitles(flag) end -- (native)
@@ -6273,7 +6245,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param duration integer
     function TerrainDeformStop(deformation, duration) end -- (native)
 
-    function TerrainDeformStopAll() end               -- (native)
+    function TerrainDeformStopAll() end                   -- (native)
 
     ---@param modelName string
     ---@param x number
@@ -6679,15 +6651,15 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param timeout number
     function PreloadEnd(timeout) end -- (native)
 
-    function PreloadStart() end  -- (native)
+    function PreloadStart() end      -- (native)
 
-    function PreloadRefresh() end -- (native)
+    function PreloadRefresh() end    -- (native)
 
-    function PreloadEndEx() end  -- (native)
+    function PreloadEndEx() end      -- (native)
 
-    function PreloadGenClear() end -- (native)
+    function PreloadGenClear() end   -- (native)
 
-    function PreloadGenStart() end -- (native)
+    function PreloadGenStart() end   -- (native)
 
     ---@param filename string
     function PreloadGenEnd(filename) end -- (native)
@@ -6708,9 +6680,9 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param testName string
     function AutomationTestStart(testName) end -- (native)
 
-    function AutomationTestEnd() end       -- (native)
+    function AutomationTestEnd() end           -- (native)
 
-    function AutomationTestingFinished() end -- (native)
+    function AutomationTestingFinished() end   -- (native)
 
     --  JAPI Functions
     ---@return number
@@ -7229,7 +7201,8 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param easeOutDuration number
     ---@param smoothFactor number
     function BlzCameraSetupApplyForceDurationSmooth(whichSetup, doPan, forcedDuration, easeInDuration, easeOutDuration,
-                                                    smoothFactor) end                                                                 -- (native)
+                                                    smoothFactor)
+    end                                                               -- (native)
 
     ---@param enable boolean
     function BlzEnableTargetIndicator(enable) end -- (native)
@@ -7246,7 +7219,7 @@ OnInit.module("TotalControl/Warcraft3/Warcraft3CommonOverride", function(require
     ---@param fps integer
     function BlzStartRecording(fps) end -- (native)
 
-    function BlzEndRecording() end  -- (native)
+    function BlzEndRecording() end      -- (native)
 
     ---@param whichUnit unit
     ---@param show boolean

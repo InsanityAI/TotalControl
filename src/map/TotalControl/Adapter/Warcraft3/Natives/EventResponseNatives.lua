@@ -86,7 +86,7 @@ OnInit.module("TotalControl/Adapter/Warcraft3/Natives/EventResponseNatives", fun
     EventResponseNatives.GetEventDamageType = BlzGetEventDamageType
     EventResponseNatives.SetEventWeaponType = BlzSetEventWeaponType
     EventResponseNatives.GetEventWeaponType = BlzGetEventWeaponType
-    EventResponseNatives.GetEventIsFromAttack = BlzGetEventIsAttack
+    EventResponseNatives.GetEventIsDamageFromAttack = BlzGetEventIsAttack
 
     -- these obviously apply only to hero-units, and as such, there is no need to refer them as units.
     EventResponseNatives.GetLevelingHero = GetLevelingUnit

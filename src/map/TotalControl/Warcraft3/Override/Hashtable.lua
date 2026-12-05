@@ -11,6 +11,7 @@ OnInit.module("TotalControl/Warcraft3/Override/Hashtable", function(require)
         HANDLE = 'handle'
     }
 
+    ---@diagnostic disable-next-line: duplicate-doc-alias
     ---@alias hashtable MDTable
 
     ---@param h handle

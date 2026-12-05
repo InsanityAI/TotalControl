@@ -1,4 +1,3 @@
----@class TCWidget: WorldObject
+---@class TCWidget: TCWorldObject
 ---@field health number
 ---@field maxHealth number
----@field armorType

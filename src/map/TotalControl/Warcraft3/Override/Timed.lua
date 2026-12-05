@@ -3,6 +3,7 @@ OnInit.module("TotalControl/Warcraft3/Override/Timed", function(require)
     -- ============================================================================
     --  Timer API
 
+    ---@diagnostic disable-next-line: duplicate-doc-alias
     ---@alias timer TCTimer
 
     local timerContexts = setmetatable({}, {__mode = 'kv'}) ---@type table<thread, TCTimer>

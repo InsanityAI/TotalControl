@@ -7,6 +7,7 @@
 ---@alias vector number
 -- expected integer value between 0 and 100
 ---@alias percentile number
+---@diagnostic disable-next-line: duplicate-doc-alias
 ---@alias integer number
 
 ---@alias Animation string|AnimationSequence
